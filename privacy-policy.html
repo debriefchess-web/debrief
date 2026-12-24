@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="What the Debrief Chrome extension reads, what it keeps, and how to delete it.">
+<title>Debrief: Analyzer for Chess.com - Privacy policy</title>
+<style>
+  :root {
+    --page: #f7f4ee;
+    --text: #2b2926;
+    --strong: #171614;
+    --muted: #65605a;
+    --line: #ddd6ca;
+    --card: #ffffff;
+    --link: #3f6a1f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #1e1d1b;
+      --text: #d3d0cb;
+      --strong: #ffffff;
+      --muted: #a39f99;
+      --line: #3b3935;
+      --card: #282724;
+      --link: #a3cf78;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    background: var(--page);
+    color: var(--text);
+    font: 400 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+    overflow-wrap: break-word;
+  }
+  main { max-width: 660px; margin: 0 auto; }
+  h1, h2, b { color: var(--strong); }
+  h1 { margin: 0 0 4px; font-size: 30px; line-height: 1.2; }
+  h2 { margin: 40px 0 8px; font-size: 21px; line-height: 1.3; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--link); }
+  .sub { margin-bottom: 28px; color: var(--muted); font-size: 15px; }
+  .short { padding: 18px 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+  .short p:last-child { margin-bottom: 0; }
+  .we { margin-top: 20px; }
+  footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="sub">Debrief: Analyzer for Chess.com, a Chrome extension<br>Last updated: 23 December 2026</p>
+
+  <div class="short">
+    <p><b>In short:</b> Debrief reviews your finished Chess.com games on your own computer. It reads the game you review, and keeps your settings and recent engine results in your browser.</p>
+    <p>It sends nothing to us. The only company it contacts is Chess.com, to get the game.</p>
+  </div>
+
+  <p class="we">"We" and "us" on this page mean the developer of Debrief.</p>
+
+  <h2>What Debrief reads</h2>
+  <p>After you press "Agree and continue" on Debrief's welcome page, it reads:</p>
+  <ul>
+    <li><b>The game:</b> its number, moves, clock times, time control, opening name, result and how it ended.</li>
+    <li><b>Both players:</b> usernames, ratings and profile pictures, as Chess.com shows them.</li>
+    <li><b>A game you paste in:</b> the PGN text, if you use that box.</li>
+  </ul>
+  <p>On Chess.com pages, Debrief also looks at the page's address and at whether a board, a move list, a result or the buttons of a running game are showing. That is how it knows when to show its own button, and when to stay off because you are playing. It does this before you agree too. None of it is saved, and it doesn't leave your browser.</p>
+  <p>Debrief doesn't read your Chess.com password, messages or email address, and it doesn't run on other websites.</p>
+
+  <h2>What it uses this for</h2>
+  <p>Only the review: working out accuracy, move labels and best moves, and showing them next to the players' names, ratings and pictures. Ratings also go into the estimate of how strongly each player played.</p>
+
+  <h2>When it reads a game, and how</h2>
+  <p>Debrief reads a game when you open a review, and when a game you played in that tab ends, so the review is ready for you. You can turn the second one off in Debrief's settings ("Ready when a game ends").</p>
+  <p>It takes the game from the page and from Chess.com, over encrypted connections (HTTPS):</p>
+  <ul>
+    <li>It asks www.chess.com for the game by its number. Your browser adds your Chess.com sign-in to that request, as it does on any Chess.com page. Debrief doesn't see that sign-in or keep it.</li>
+    <li>If that gets no answer, it asks Chess.com's public game data (api.chess.com) for the recent games of the players shown on the page. For this it sends their usernames, but not your sign-in. It looks for the game you opened, in at most the last two months of games listed for each player, and drops the rest.</li>
+    <li>Your browser loads the profile pictures from the addresses Chess.com gives for them.</li>
+  </ul>
+  <p>Chess.com can see these requests, as it sees your other visits to its site. What it does with them is covered by <a href="https://www.chess.com/legal/privacy">Chess.com's own privacy policy</a>.</p>
+
+  <h2>What it keeps, and where</h2>
+  <p>Debrief saves three things, in Chrome's storage for the extension on your computer:</p>
+  <ul>
+    <li><b>Your settings,</b> such as engine depth and whether sounds are on.</li>
+    <li><b>The engine's results for your last 25 reviews:</b> scores and suggested moves, and when they were saved. They are filed under a code made from the game's moves, without usernames, ratings or a link to the game. When there are more than 25, the oldest is deleted.</li>
+    <li><b>Your answer on the welcome page,</b> and when you gave it.</li>
+  </ul>
+  <p>This isn't synced to your Google account or to your other devices. The players' names, ratings and pictures are only held in the open tab and are gone when you close it.</p>
+  <p>If you choose "Copy PGN with analysis" or "Download PGN", the game goes to your clipboard or your downloads folder, with both usernames in it. That copy is yours to keep or delete.</p>
+
+  <h2>What it sends or shares</h2>
+  <p>We receive nothing. Debrief has no server, no accounts, no ads, no analytics and no tracking. The chess engine, Stockfish 19, is part of the extension and runs on your computer.</p>
+  <p>The only company Debrief shares anything with is Chess.com: the requests described above, which carry a game number or a username.</p>
+
+  <h2>How to delete it</h2>
+  <ul>
+    <li><b>Delete everything:</b> remove Debrief from Chrome (right-click its icon, then "Remove from Chrome"). Chrome deletes what it saved along with it. This is also how you take back your agreement.</li>
+    <li><b>Pause it:</b> switch Debrief off on Chrome's extensions page (chrome://extensions). What it saved stays until you remove it.</li>
+  </ul>
+  <p>Clearing your browsing history doesn't delete Debrief's data. We have no copy of it, so there is nothing for us to delete.</p>
+
+  <h2>Limited Use</h2>
+  <p>Debrief's use of the information it reads, including any received from Google APIs, adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+  <p>That means the information is used only to review the game. It isn't sold, it isn't used for ads or to judge anyone's credit, and no person on our side can read it.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, this page and the date at the top change with it. If a new version of Debrief starts to read, keep or send anything else, Debrief itself will tell you and ask you first.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:debriefchess@gmail.com">debriefchess@gmail.com</a></p>
+
+  <footer>
+    <p>Debrief is not affiliated with Chess.com.</p>
+    <p>This page has no cookies or trackers of ours. It is hosted on GitHub Pages, which logs visitors' IP addresses for security.</p>
+  </footer>
+</main>
+</body>
+</html>
